@@ -47,7 +47,7 @@ LEMMATIZER = WordNetLemmatizer()
 
 MODEL_PATH = "model.pkl"
 VECTORIZER_PATH = "vectorizer.pkl"
-DATASET_PATH = "dataset/news.csv"
+DATASET_PATH = "news.csv"
 
 
 # --------------------------------------------------------------------------------
